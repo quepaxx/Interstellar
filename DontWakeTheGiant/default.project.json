@@ -1,0 +1,113 @@
+{
+  "name": "DontWakeTheGiant",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "MoveMode": {
+          "$className": "RemoteEvent"
+        },
+        "DropLoot": {
+          "$className": "RemoteEvent"
+        },
+        "PlaceTrap": {
+          "$className": "RemoteEvent"
+        },
+        "ExitHide": {
+          "$className": "RemoteEvent"
+        },
+        "AdminCommand": {
+          "$className": "RemoteEvent"
+        },
+        "Request": {
+          "$className": "RemoteFunction"
+        },
+        "Notify": {
+          "$className": "RemoteEvent"
+        },
+        "InventoryUpdated": {
+          "$className": "RemoteEvent"
+        },
+        "NoiseEvent": {
+          "$className": "RemoteEvent"
+        },
+        "RoundResults": {
+          "$className": "RemoteEvent"
+        },
+        "ProfileUpdated": {
+          "$className": "RemoteEvent"
+        },
+        "Effect": {
+          "$className": "RemoteEvent"
+        }
+      },
+      "GameState": {
+        "$className": "Configuration",
+        "$attributes": {
+          "RoundState": "WaitingForPlayers",
+          "TimeLeft": 0,
+          "Alertness": 0,
+          "MonsterState": "Sleeping",
+          "MapId": "",
+          "PlayersAlive": 0
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      },
+      "$properties": {
+        "CharacterWalkSpeed": 16,
+        "CharacterJumpPower": 50,
+        "CameraMaxZoomDistance": 60,
+        "EnableMouseLockOption": false
+      }
+    },
+    "StarterGui": {
+      "$properties": {
+        "ResetPlayerGuiOnSpawn": false
+      }
+    },
+    "Players": {
+      "$properties": {
+        "RespawnTime": 3
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "Gravity": 196.2,
+        "StreamingEnabled": false
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "Ambient": [
+          0.45,
+          0.42,
+          0.5
+        ],
+        "OutdoorAmbient": [
+          0.6,
+          0.58,
+          0.65
+        ],
+        "Brightness": 2.5,
+        "ClockTime": 14.5,
+        "GlobalShadows": true,
+        "Technology": "Future"
+      }
+    }
+  }
+}
